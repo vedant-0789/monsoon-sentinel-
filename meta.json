@@ -1,0 +1,7 @@
+{
+  "fetched_at": "2027-01-02T19:57:31+00:00",
+  "rows": 15120,
+  "source": "Open-Meteo forecast API (best-match NWP)",
+  "first": "2026-11-23 00:00:00",
+  "last": "2027-01-03 23:00:00"
+}
